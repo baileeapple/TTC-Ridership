@@ -1,0 +1,5 @@
+duckdb
+openpyxl
+pandas
+matplotlib
+jupyter
